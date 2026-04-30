@@ -1,0 +1,11 @@
+speechrecognition
+pyttsx3
+pyautogui  # optional, for future command execution
+keyboard
+opencv-python
+pytesseract
+pillow
+numpy
+vosk  # optional, for offline STT
+requests
+python-dotenv

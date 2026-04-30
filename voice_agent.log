@@ -1,0 +1,317 @@
+2025-11-10 00:36:09,813 INFO Agent started
+2025-11-10 02:49:59,605 INFO Agent started
+2025-11-11 12:43:33,422 INFO Agent started
+2026-04-30 10:05:11,219 [INFO] Agent starting...
+2026-04-30 10:05:11,350 [INFO] Could not import comtypes.gen, trying to create it.
+2026-04-30 10:05:11,351 [INFO] Created comtypes.gen directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:05:11,352 [INFO] Writing __init__.py file: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen\__init__.py'
+2026-04-30 10:05:11,388 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:05:11,431 [INFO] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-30 10:05:11,440 [INFO] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-30 10:05:11,577 [INFO] # Generating comtypes.gen.SpeechLib
+2026-04-30 10:05:11,592 [INFO] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-30 10:05:11,594 [INFO] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-30 10:05:11,607 [INFO] # Generating comtypes.gen.stdole
+2026-04-30 10:07:55,378 [INFO] Agent starting...
+2026-04-30 10:07:55,502 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:07:55,503 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:07:55,795 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:07:55,795 [INFO] Agent ready. Hold F8 and speak.
+2026-04-30 10:07:55,795 [INFO] TTS: Agent ready. Hold F8 and speak.
+2026-04-30 10:08:23,002 [INFO] Agent starting...
+2026-04-30 10:08:23,112 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:08:23,112 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:08:23,371 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:11:13,800 [INFO] Agent starting...
+2026-04-30 10:11:13,912 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:11:13,913 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:11:14,153 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:11:14,154 [INFO] Agent ready. Hold F8 and speak.
+2026-04-30 10:11:14,154 [INFO] TTS: Agent ready. Hold F8 and speak.
+2026-04-30 10:16:18,768 [CRITICAL] Fatal error: module 'keyboard' has no attribute 'KeyboardInterrupt'
+Traceback (most recent call last):
+  File "C:\voice_agent\voice_screen_agent.py", line 586, in listen_loop
+    time.sleep(0.03)
+    ~~~~~~~~~~^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\voice_agent\voice_screen_agent.py", line 599, in main
+    listen_loop()
+    ~~~~~~~~~~~^^
+  File "C:\voice_agent\voice_screen_agent.py", line 587, in listen_loop
+    except keyboard.KeyboardInterrupt:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'keyboard' has no attribute 'KeyboardInterrupt'
+2026-04-30 10:19:29,348 [INFO] Agent starting...
+2026-04-30 10:19:29,447 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:19:29,449 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:19:29,705 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:19:29,711 [INFO] Agent ready. Hold SPACE and speak.
+2026-04-30 10:19:29,712 [INFO] TTS: Agent ready. Hold SPACE and speak.
+2026-04-30 10:19:38,217 [INFO] TTS: Listening
+2026-04-30 10:19:38,794 [INFO] Hotkey detected, listening...
+2026-04-30 10:19:48,956 [INFO] Google STT: hello
+2026-04-30 10:19:48,958 [INFO] User said: 'hello'
+2026-04-30 10:19:51,009 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-30 10:19:51,018 [ERROR] OpenAI API key invalid.
+2026-04-30 10:19:51,020 [INFO] TTS: OpenAI authentication failed.
+2026-04-30 10:19:51,616 [INFO] Executing intent: {'type': 'unknown', 'raw': 'hello'}
+2026-04-30 10:19:51,616 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 10:20:43,127 [INFO] TTS: Listening
+2026-04-30 10:20:44,155 [INFO] Hotkey detected, listening...
+2026-04-30 10:20:54,053 [INFO] STT could not understand audio.
+2026-04-30 10:20:54,054 [INFO] User said: ''
+2026-04-30 10:20:54,055 [INFO] TTS: I didn't catch that.
+2026-04-30 10:21:41,193 [INFO] TTS: Listening
+2026-04-30 10:21:42,248 [INFO] Hotkey detected, listening...
+2026-04-30 10:21:52,268 [INFO] STT could not understand audio.
+2026-04-30 10:21:52,268 [INFO] User said: ''
+2026-04-30 10:21:52,269 [INFO] TTS: I didn't catch that.
+2026-04-30 10:22:55,053 [INFO] TTS: Listening
+2026-04-30 10:22:56,095 [INFO] Hotkey detected, listening...
+2026-04-30 10:23:06,029 [INFO] STT could not understand audio.
+2026-04-30 10:23:06,030 [INFO] User said: ''
+2026-04-30 10:23:06,031 [INFO] TTS: I didn't catch that.
+2026-04-30 10:23:10,232 [INFO] TTS: Listening
+2026-04-30 10:23:10,834 [INFO] Hotkey detected, listening...
+2026-04-30 10:23:20,744 [INFO] STT could not understand audio.
+2026-04-30 10:23:20,745 [INFO] User said: ''
+2026-04-30 10:23:20,745 [INFO] TTS: I didn't catch that.
+2026-04-30 10:25:35,408 [INFO] Agent starting...
+2026-04-30 10:25:35,546 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:25:35,547 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:25:35,835 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:27:56,669 [INFO] TTS: Listening
+2026-04-30 10:27:57,625 [INFO] Hotkey detected, listening...
+2026-04-30 10:28:07,563 [INFO] STT could not understand audio.
+2026-04-30 10:28:07,563 [INFO] User said: ''
+2026-04-30 10:28:07,564 [INFO] TTS: I didn't catch that.
+2026-04-30 10:30:41,115 [INFO] Agent starting...
+2026-04-30 10:30:41,233 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:30:41,234 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:30:41,505 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:30:54,239 [INFO] Agent starting...
+2026-04-30 10:30:54,364 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:30:54,365 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:30:54,630 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:32:05,083 [INFO] Agent starting...
+2026-04-30 10:32:05,209 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:32:05,210 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:32:05,494 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:32:50,397 [INFO] TTS: Listening
+2026-04-30 10:32:51,396 [INFO] Hotkey detected, listening...
+2026-04-30 10:33:01,567 [INFO] STT could not understand audio.
+2026-04-30 10:33:01,567 [INFO] User said: ''
+2026-04-30 10:33:01,568 [INFO] TTS: I didn't catch that.
+2026-04-30 10:33:05,342 [INFO] TTS: Listening
+2026-04-30 10:33:06,050 [INFO] Hotkey detected, listening...
+2026-04-30 10:33:16,007 [INFO] Google STT: exit
+2026-04-30 10:33:16,009 [INFO] User said: 'exit'
+2026-04-30 10:33:16,827 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-30 10:33:16,829 [ERROR] OpenAI API key invalid.
+2026-04-30 10:33:16,829 [INFO] TTS: OpenAI authentication failed.
+2026-04-30 10:33:17,427 [INFO] Executing intent: {'type': 'unknown', 'raw': 'exit'}
+2026-04-30 10:33:17,428 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 10:33:31,171 [INFO] TTS: Listening
+2026-04-30 10:33:32,203 [INFO] Hotkey detected, listening...
+2026-04-30 10:33:42,194 [INFO] STT could not understand audio.
+2026-04-30 10:33:42,195 [INFO] User said: ''
+2026-04-30 10:33:42,195 [INFO] TTS: I didn't catch that.
+2026-04-30 10:33:58,762 [INFO] Agent starting...
+2026-04-30 10:33:58,885 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:33:58,886 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:33:59,151 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:34:26,205 [INFO] Agent starting...
+2026-04-30 10:34:26,329 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:34:26,330 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:34:26,592 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:34:29,330 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:29,338 [INFO] Retrying request to /chat/completions in 0.465466 seconds
+2026-04-30 10:34:30,148 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:30,149 [INFO] Retrying request to /chat/completions in 0.992808 seconds
+2026-04-30 10:34:31,684 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:31,687 [ERROR] OpenAI error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 10:34:54,435 [INFO] Agent starting...
+2026-04-30 10:34:54,554 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:34:54,555 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:34:54,828 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:34:57,392 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:57,393 [INFO] Retrying request to /chat/completions in 0.427738 seconds
+2026-04-30 10:34:58,207 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:58,208 [INFO] Retrying request to /chat/completions in 0.845744 seconds
+2026-04-30 10:34:59,640 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:34:59,642 [ERROR] OpenAI error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 10:38:20,985 [INFO] Agent starting...
+2026-04-30 10:38:21,106 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:38:21,107 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:38:57,845 [INFO] Agent starting...
+2026-04-30 10:38:57,957 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:38:57,958 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:38:58,253 [INFO] OpenAI API key loaded: sk-proj-...-WwA
+2026-04-30 10:38:59,371 [INFO] OpenAI client initialized — GPT parsing enabled
+2026-04-30 10:38:59,372 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:54:28,057 [INFO] Agent starting...
+2026-04-30 10:54:28,148 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:54:28,149 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:54:28,365 [INFO] OpenAI API key loaded: sk-proj-...-WwA
+2026-04-30 10:54:29,354 [INFO] OpenAI client initialized — GPT parsing enabled
+2026-04-30 10:54:29,355 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:54:29,356 [INFO] Agent ready. Hold SPACE and speak. OpenAI enabled.
+2026-04-30 10:54:29,356 [INFO] TTS: Agent ready. Hold SPACE and speak.
+2026-04-30 10:54:39,187 [INFO] TTS: Listening
+2026-04-30 10:54:40,142 [INFO] Hotkey detected, listening...
+2026-04-30 10:54:50,711 [INFO] Google STT: hello
+2026-04-30 10:54:50,712 [INFO] User said: 'hello'
+2026-04-30 10:54:52,554 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:54:52,556 [INFO] Retrying request to /chat/completions in 0.403282 seconds
+2026-04-30 10:54:53,270 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:54:53,271 [INFO] Retrying request to /chat/completions in 0.774346 seconds
+2026-04-30 10:54:54,397 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:54:54,400 [ERROR] OpenAI rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 10:54:54,401 [INFO] TTS: OpenAI quota exceeded. Using basic commands only.
+2026-04-30 10:54:55,094 [INFO] Executing intent: {'type': 'unknown', 'raw': 'hello'}
+2026-04-30 10:54:55,095 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 10:57:52,507 [INFO] Agent starting...
+2026-04-30 10:57:52,635 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 10:57:52,635 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 10:57:52,871 [INFO] OpenAI API key loaded: sk-proj-...-WwA
+2026-04-30 10:57:54,023 [INFO] OpenAI client initialized — GPT parsing enabled
+2026-04-30 10:57:54,024 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 10:57:56,559 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:57:56,560 [INFO] Retrying request to /chat/completions in 0.497958 seconds
+2026-04-30 10:57:57,598 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:57:57,598 [INFO] Retrying request to /chat/completions in 0.884972 seconds
+2026-04-30 10:57:58,827 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-30 10:57:58,829 [ERROR] OpenAI rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 10:57:58,829 [INFO] TTS: OpenAI quota exceeded. Using basic commands only.
+2026-04-30 11:01:18,325 [INFO] TTS: Listening
+2026-04-30 11:01:19,336 [INFO] Hotkey detected, listening...
+2026-04-30 11:01:29,197 [INFO] STT could not understand audio.
+2026-04-30 11:01:29,198 [INFO] User said: ''
+2026-04-30 11:01:29,198 [INFO] TTS: I didn't catch that.
+2026-04-30 11:03:07,622 [INFO] TTS: Listening
+2026-04-30 11:03:08,678 [INFO] Hotkey detected, listening...
+2026-04-30 11:03:18,943 [INFO] Google STT: exit exit
+2026-04-30 11:03:18,944 [INFO] User said: 'exit exit'
+2026-04-30 11:03:18,944 [INFO] Executing intent: {'type': 'handler', 'action': 'exit_agent', 'target': None, 'raw': 'exit exit'}
+2026-04-30 11:03:18,944 [INFO] TTS: Goodbye.
+2026-04-30 11:03:19,536 [INFO] Agent stopped.
+2026-04-30 11:03:19,538 [INFO] TTS: Shutting down.
+2026-04-30 11:04:25,687 [INFO] Agent starting...
+2026-04-30 11:04:25,792 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 11:04:25,792 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 11:04:26,033 [INFO] OpenAI API key loaded: sk-or-v1...aeca
+2026-04-30 11:04:27,062 [INFO] OpenAI client initialized — GPT parsing enabled
+2026-04-30 11:04:27,063 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 11:04:27,063 [INFO] Agent ready. Hold SPACE and speak. OpenAI enabled.
+2026-04-30 11:04:27,064 [INFO] TTS: Agent ready. Hold SPACE and speak.
+2026-04-30 11:04:36,178 [INFO] TTS: Listening
+2026-04-30 11:04:36,768 [INFO] Hotkey detected, listening...
+2026-04-30 11:04:46,823 [INFO] Google STT: hello
+2026-04-30 11:04:46,823 [INFO] User said: 'hello'
+2026-04-30 11:04:48,855 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-30 11:04:48,857 [ERROR] OpenAI authentication failed — check API key
+2026-04-30 11:04:48,858 [INFO] TTS: OpenAI authentication failed.
+2026-04-30 11:04:49,482 [INFO] Executing intent: {'type': 'unknown', 'raw': 'hello'}
+2026-04-30 11:04:49,483 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 11:05:38,530 [INFO] TTS: Listening
+2026-04-30 11:05:39,531 [INFO] Hotkey detected, listening...
+2026-04-30 11:05:49,401 [INFO] STT could not understand audio.
+2026-04-30 11:05:49,401 [INFO] User said: ''
+2026-04-30 11:05:49,402 [INFO] TTS: I didn't catch that.
+2026-04-30 11:05:51,911 [INFO] TTS: Listening
+2026-04-30 11:05:52,384 [INFO] Hotkey detected, listening...
+2026-04-30 11:06:02,073 [INFO] STT could not understand audio.
+2026-04-30 11:06:02,074 [INFO] User said: ''
+2026-04-30 11:06:02,074 [INFO] TTS: I didn't catch that.
+2026-04-30 11:06:03,810 [INFO] TTS: Listening
+2026-04-30 11:06:04,237 [INFO] Hotkey detected, listening...
+2026-04-30 11:06:13,952 [INFO] STT could not understand audio.
+2026-04-30 11:06:13,953 [INFO] User said: ''
+2026-04-30 11:06:13,953 [INFO] TTS: I didn't catch that.
+2026-04-30 11:06:20,378 [INFO] TTS: Listening
+2026-04-30 11:06:21,349 [INFO] Hotkey detected, listening...
+2026-04-30 11:06:31,257 [INFO] STT could not understand audio.
+2026-04-30 11:06:31,258 [INFO] User said: ''
+2026-04-30 11:06:31,258 [INFO] TTS: I didn't catch that.
+2026-04-30 11:13:11,905 [INFO] TTS: Listening
+2026-04-30 11:13:13,011 [INFO] Hotkey detected, listening...
+2026-04-30 11:13:23,026 [INFO] STT could not understand audio.
+2026-04-30 11:13:23,027 [INFO] User said: ''
+2026-04-30 11:13:23,027 [INFO] TTS: I didn't catch that.
+2026-04-30 11:13:28,515 [INFO] TTS: Listening
+2026-04-30 11:13:29,126 [INFO] Hotkey detected, listening...
+2026-04-30 11:13:39,235 [INFO] Google STT: hello
+2026-04-30 11:13:39,238 [INFO] User said: 'hello'
+2026-04-30 11:13:40,087 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-30 11:13:40,088 [ERROR] OpenAI authentication failed — check API key
+2026-04-30 11:13:40,088 [INFO] TTS: OpenAI authentication failed.
+2026-04-30 11:13:40,681 [INFO] Executing intent: {'type': 'unknown', 'raw': 'hello'}
+2026-04-30 11:13:40,682 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 11:14:00,845 [INFO] TTS: Listening
+2026-04-30 11:14:01,872 [INFO] Hotkey detected, listening...
+2026-04-30 11:14:11,873 [INFO] STT could not understand audio.
+2026-04-30 11:14:11,874 [INFO] User said: ''
+2026-04-30 11:14:11,874 [INFO] TTS: I didn't catch that.
+2026-04-30 11:14:13,918 [INFO] TTS: Listening
+2026-04-30 11:14:14,464 [INFO] Hotkey detected, listening...
+2026-04-30 11:14:24,367 [INFO] Google STT: exit
+2026-04-30 11:14:24,368 [INFO] User said: 'exit'
+2026-04-30 11:14:24,368 [INFO] Executing intent: {'type': 'handler', 'action': 'exit_agent', 'target': None, 'raw': 'exit'}
+2026-04-30 11:14:24,369 [INFO] TTS: Goodbye.
+2026-04-30 11:14:24,963 [INFO] Agent stopped.
+2026-04-30 11:14:24,964 [INFO] TTS: Shutting down.
+2026-04-30 11:20:08,816 [INFO] Agent starting...
+2026-04-30 11:20:08,947 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 11:20:08,947 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 11:20:09,229 [INFO] API key loaded: sk-or-v1...a9a7
+2026-04-30 11:20:09,229 [INFO] Detected OpenRouter API key — using base URL: https://openrouter.ai/api/v1
+2026-04-30 11:20:10,333 [INFO] OpenRouter client initialized — GPT parsing enabled
+2026-04-30 11:20:10,334 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 11:22:02,863 [INFO] Agent starting...
+2026-04-30 11:22:02,960 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Gaurav\\AppData\\Roaming\\Python\\Python314\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-30 11:22:02,961 [INFO] Using writeable comtypes cache directory: 'C:\Users\Gaurav\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-30 11:22:03,181 [INFO] API key loaded: sk-or-v1...a9a7
+2026-04-30 11:22:03,182 [INFO] Detected OpenRouter API key — using base URL: https://openrouter.ai/api/v1
+2026-04-30 11:22:04,189 [INFO] OpenRouter client initialized — GPT parsing enabled
+2026-04-30 11:22:04,189 [INFO] VOSK model not found. Using Google STT (requires internet).
+2026-04-30 11:22:04,190 [INFO] Agent ready. Hold SPACE and speak. OpenAI enabled.
+2026-04-30 11:22:04,190 [INFO] TTS: Agent ready. Hold SPACE and speak.
+2026-04-30 11:22:14,806 [INFO] TTS: Listening
+2026-04-30 11:22:15,772 [INFO] Hotkey detected, listening...
+2026-04-30 11:22:25,872 [INFO] STT could not understand audio.
+2026-04-30 11:22:25,873 [INFO] User said: ''
+2026-04-30 11:22:25,873 [INFO] TTS: I didn't catch that.
+2026-04-30 11:22:30,111 [INFO] TTS: Listening
+2026-04-30 11:22:30,705 [INFO] Hotkey detected, listening...
+2026-04-30 11:22:40,597 [INFO] Google STT: hello hello
+2026-04-30 11:22:40,598 [INFO] User said: 'hello hello'
+2026-04-30 11:22:42,717 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-30 11:22:43,402 [INFO] Executing intent: {'type': 'openai', 'parsed': {'action': 'unknown', 'confirm': 'no'}, 'raw': 'hello hello'}
+2026-04-30 11:22:43,402 [INFO] TTS: Sorry, I couldn't handle that command.
+2026-04-30 11:23:33,018 [INFO] TTS: Listening
+2026-04-30 11:23:34,016 [INFO] Hotkey detected, listening...
+2026-04-30 11:23:44,111 [INFO] STT could not understand audio.
+2026-04-30 11:23:44,111 [INFO] User said: ''
+2026-04-30 11:23:44,112 [INFO] TTS: I didn't catch that.
+2026-04-30 11:23:48,888 [INFO] TTS: Listening
+2026-04-30 11:23:49,530 [INFO] Hotkey detected, listening...
+2026-04-30 11:23:59,573 [INFO] STT could not understand audio.
+2026-04-30 11:23:59,574 [INFO] User said: ''
+2026-04-30 11:23:59,575 [INFO] TTS: I didn't catch that.
+2026-04-30 11:24:01,973 [INFO] TTS: Listening
+2026-04-30 11:24:02,474 [INFO] Hotkey detected, listening...
+2026-04-30 11:24:12,228 [INFO] STT could not understand audio.
+2026-04-30 11:24:12,228 [INFO] User said: ''
+2026-04-30 11:24:12,229 [INFO] TTS: I didn't catch that.
+2026-04-30 11:24:13,920 [INFO] TTS: Listening
+2026-04-30 11:24:14,416 [INFO] Hotkey detected, listening...
+2026-04-30 11:24:24,458 [INFO] Google STT: stop exit
+2026-04-30 11:24:24,458 [INFO] User said: 'stop exit'
+2026-04-30 11:24:24,459 [INFO] Executing intent: {'type': 'handler', 'action': 'exit_agent', 'target': None, 'raw': 'stop exit'}
+2026-04-30 11:24:24,459 [INFO] TTS: Goodbye.
+2026-04-30 11:24:25,070 [INFO] Agent stopped.
+2026-04-30 11:24:25,070 [INFO] TTS: Shutting down.

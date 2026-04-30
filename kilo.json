@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "description": "Voice Screen Agent for Windows",
+  "commands": [
+    {
+      "name": "voice-agent",
+      "command": "python voice_screen_agent.py",
+      "description": "Start voice-controlled screen automation",
+      "tags": ["voice", "automation", "ocr"]
+    }
+  ]
+}
